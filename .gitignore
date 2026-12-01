@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Advent of Code downloaded puzzle and test inputs
+**/Inputs/*.txt
+
+# Generated .NET upgrade scenario artifacts
+.github/upgrades/

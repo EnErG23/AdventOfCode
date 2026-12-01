@@ -69,6 +69,7 @@ namespace AdventOfCode.Helpers
             result = WebUtility.HtmlDecode(result);
 
             var path = $"Y{Year}\\Inputs\\{day}-test.txt";
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
             await File.WriteAllTextAsync(path, result);
         }
 
@@ -85,6 +86,7 @@ namespace AdventOfCode.Helpers
             var result = streamReader.ReadToEnd() ?? "";
 
             var path = $"Y{Year}\\Inputs\\{day}.txt";
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
             await File.WriteAllTextAsync(path, result);
         }
 

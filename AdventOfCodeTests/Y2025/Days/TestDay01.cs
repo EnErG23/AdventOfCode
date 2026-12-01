@@ -12,7 +12,7 @@ namespace AdventOfCodeTests.Y2025.Days
 
         Day01? testDay;
         Day01? day;
-        string[] results = new[] { "3", "992", "6", "6133" };
+        string[] results = new[] { "186276", "208811148", "193050", "36672000" };
 
         public TestDay01()
         {
